@@ -1,0 +1,62 @@
+version: 2
+
+models:
+
+  - name: dim_customers
+    description: Dimension des clients identifiés.
+
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_products
+    description: Dimension des codes produits.
+
+    columns:
+      - name: stock_code
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_dates
+    description: Calendrier des transactions.
+
+    columns:
+      - name: transaction_date
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_order_lines
+    description: Table de faits des lignes de facturation.
+
+    columns:
+
+      - name: customer_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_id
+
+      - name: stock_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: stock_code
+
+      - name: transaction_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_dates')
+                field: transaction_date
+
+      - name: line_amount
+        data_tests:
+          - not_null
