@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: retail
+    database: marketing-intelligence-copilot
+    schema: marketing_raw
+
+    description: >
+      Données transactionnelles brutes du dataset
+      Online Retail II.
+
+    tables:
+      - name: transactions
+
+        description: >
+          Lignes de transactions commerciales
+          importées depuis le fichier Excel source.

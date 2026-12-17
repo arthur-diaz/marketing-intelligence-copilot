@@ -1,0 +1,31 @@
+*# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/processed/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+application_default_credentials.json
+service-account*.json
+
+# dbt
+marketing_analytics/target/
+marketing_analytics/dbt_packages/
+marketing_analytics/logs/
+marketing_analytics/profiles.yml
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

@@ -1,0 +1,44 @@
+version: 2
+
+models:
+  - name: stg_transactions
+
+    description: >
+      Transactions standardisées et enrichies
+      à partir de la table brute Online Retail II.
+
+    columns:
+
+      - name: invoice_id
+        description: Identifiant de la facture.
+        data_tests:
+          - not_null
+
+      - name: stock_code
+        description: Identifiant du produit.
+        data_tests:
+          - not_null
+
+      - name: quantity
+        description: Quantité de produits.
+        data_tests:
+          - not_null
+
+      - name: invoice_date
+        description: Date et heure de la transaction.
+        data_tests:
+          - not_null
+
+      - name: unit_price
+        description: Prix unitaire en livres sterling.
+        data_tests:
+          - not_null
+
+      - name: customer_id
+        description: >
+          Identifiant du client, pouvant être manquant.
+
+      - name: line_amount
+        description: Montant signé de la ligne de transaction.
+        data_tests:
+          - not_null
