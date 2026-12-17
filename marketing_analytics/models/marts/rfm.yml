@@ -1,0 +1,55 @@
+version: 2
+
+models:
+
+  - name: customer_rfm
+    description: >
+      Segmentation RFM des clients identifiés,
+      calculée à une date de référence avec
+      une fenêtre de 365 jours pour F et M.
+
+    columns:
+
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: recency_days
+        data_tests:
+          - not_null
+
+      - name: r_score
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5]
+                quote: false
+
+      - name: f_score
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5]
+                quote: false
+
+      - name: m_score
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5]
+                quote: false
+
+      - name: segment
+        data_tests:
+          - not_null
+
+  - name: rfm_segment_summary
+    description: Indicateurs agrégés par segment RFM.
+
+    columns:
+
+      - name: segment
+        data_tests:
+          - unique
+          - not_null

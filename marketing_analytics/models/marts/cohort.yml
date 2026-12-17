@@ -1,0 +1,26 @@
+version: 2
+
+models:
+
+  - name: cohort_retention
+    description: >
+      Rétention mensuelle des clients regroupés
+      selon le mois de leur premier achat observé.
+
+    columns:
+
+      - name: cohort_month
+        data_tests:
+          - not_null
+
+      - name: month_number
+        data_tests:
+          - not_null
+
+      - name: cohort_size
+        data_tests:
+          - not_null
+
+      - name: retention_rate
+        data_tests:
+          - not_null

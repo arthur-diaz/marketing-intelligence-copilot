@@ -1,0 +1,43 @@
+version: 2
+
+models:
+
+  - name: fct_orders
+    description: >
+      Une ligne par facture comportant des lignes
+      positives hors annulations.
+
+    columns:
+
+      - name: invoice_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: order_date
+        data_tests:
+          - not_null
+
+      - name: gross_positive_amount
+        data_tests:
+          - not_null
+
+  - name: monthly_kpis
+    description: >
+      Indicateurs mensuels de performance commerciale.
+      Les montants sont exprimés en livres sterling.
+
+    columns:
+
+      - name: month_start
+        data_tests:
+          - unique
+          - not_null
+
+      - name: nb_positive_orders
+        data_tests:
+          - not_null
+
+      - name: gross_positive_amount
+        data_tests:
+          - not_null
