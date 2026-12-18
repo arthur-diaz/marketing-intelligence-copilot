@@ -1,0 +1,29 @@
+services:
+
+  app:
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: marketing-intelligence-copilot:local
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    env_file:
+      - .env
+
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /run/credentials/adc.json
+      GOOGLE_CLOUD_PROJECT: marketing-intelligence-copilot
+
+    volumes:
+      - type: bind
+        source: "${GCP_ADC_PATH:?GCP_ADC_PATH doit etre defini}"
+        target: /run/credentials/adc.json
+        read_only: true
+        bind:
+          create_host_path: false
+
+    init: true
