@@ -1,0 +1,22 @@
+# Exclusion par défaut
+**
+
+# Dépendances
+!pyproject.toml
+!uv.lock
+
+# Code applicatif
+!copilot/
+!copilot/**/*.py
+!dashboard/
+!dashboard/**/*.py
+
+# Exclusions de sécurité
+**/.env
+**/.env.*
+**/__pycache__/
+**/*.pyc
+**/*.pem
+**/*.key
+**/application_default_credentials.json
+**/secrets.toml
