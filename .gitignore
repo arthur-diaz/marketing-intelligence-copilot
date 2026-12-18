@@ -1,6 +1,7 @@
 *# Python
 .venv/
 __pycache__/
+.pytest_cache/
 *.pyc
 
 # Jupyter
@@ -10,6 +11,7 @@ __pycache__/
 data/raw/
 data/processed/
 artifacts/
+/evaluation/results*.csv
 
 # Secrets and credentials
 .env

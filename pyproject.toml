@@ -7,7 +7,9 @@ requires-python = ">=3.12"
 dependencies = [
     "dbt-bigquery<2",
     "dbt-core<2",
+    "google-auth>=2.63.7",
     "google-cloud-bigquery>=3.47.2",
+    "google-genai>=2.34.0",
     "joblib>=1.6.0",
     "lightgbm>=4.7.0",
     "openpyxl>=3.1.5",
@@ -16,7 +18,10 @@ dependencies = [
     "pandas-gbq>=0.26.1",
     "plotly>=7.2.0",
     "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
     "scikit-learn>=1.10.0",
+    "sqlglot>=30.40.0",
     "streamlit>=1.68.0",
 ]
 
@@ -24,4 +29,5 @@ dependencies = [
 dev = [
     "ipykernel>=7.4.0",
     "jupyterlab>=4.7.0",
+    "pytest>=9.2.0",
 ]
