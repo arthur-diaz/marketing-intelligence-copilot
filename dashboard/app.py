@@ -4,6 +4,8 @@ import streamlit as st
 
 from google.cloud import bigquery
 
+from dashboard.copilot_page import render_copilot
+
 
 # Configuration
 
@@ -53,8 +55,9 @@ page = st.sidebar.radio(
     [
         "Vue d'ensemble",
         "Segmentation client",
-        "Scoring client"
-    ]
+        "Scoring client",
+        "Copilot IA",
+    ],
 )
 
 if st.sidebar.button("Actualiser les données"):
@@ -423,3 +426,8 @@ elif page == "Scoring client":
         "Les contributions SHAP sont exprimées "
         "sur l'échelle log-odds."
     )
+
+# Copilot IA
+elif page == "Copilot IA":
+
+    render_copilot()

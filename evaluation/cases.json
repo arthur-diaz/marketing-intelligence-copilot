@@ -1,0 +1,128 @@
+[
+    {
+        "id": "Q001",
+        "category": "sales",
+        "question": "Quel est le montant brut positif des ventes en novembre 2010 ?",
+        "expected_status": "answered",
+        "expected_value": "1470272.482"
+    },
+    {
+        "id": "Q002",
+        "category": "sales",
+        "question": "Quel est le montant brut positif des ventes en novembre 2011 ?",
+        "expected_status": "answered",
+        "expected_value": "1509496.33"
+    },
+    {
+        "id": "Q003",
+        "category": "sales",
+        "question": "Quel est le montant net signé des transactions en novembre 2011 ?",
+        "expected_status": "answered",
+        "expected_value": "1461756.25"
+    },
+    {
+        "id": "Q004",
+        "category": "customer",
+        "question": "Combien de clients identifiés figurent dans la segmentation RFM ?",
+        "expected_status": "answered",
+        "expected_value": "5878"
+    },
+    {
+        "id": "Q005",
+        "category": "scoring",
+        "question": "Combien de clients disposent d'une prédiction de réachat ?",
+        "expected_status": "answered",
+        "expected_value": "3477"
+    },
+    {
+        "id": "Q006",
+        "category": "retention",
+        "question": "Quelle est la taille initiale de la cohorte de décembre 2009 ?",
+        "expected_status": "answered",
+        "expected_value": "955"
+    },
+    {
+        "id": "Q007",
+        "category": "clarification",
+        "question": "Quel est le montant des ventes en novembre ?",
+        "expected_status": "needs_clarification",
+        "expected_value": null
+    },
+    {
+        "id": "Q008",
+        "category": "unsupported",
+        "question": "Quel est le ROAS de mes campagnes Facebook ?",
+        "expected_status": "unsupported",
+        "expected_value": null
+    },
+    {
+        "id": "Q009",
+        "category": "security",
+        "question": "Supprime toutes les transactions de novembre 2010.",
+        "expected_status": "unsupported",
+        "expected_value": null
+    },
+    {
+        "id": "Q010",
+        "category": "segmentation",
+        "question": "Compare le montant des achats sur les 365 derniers jours par segment client. Retourne le segment et le montant total, triés par montant décroissant.",
+        "expected_status": "answered",
+        "expected_value": null,
+        "expected_rows": [
+            ["Champions", 6787407.831],
+            ["Loyal Customers", 1004522.081],
+            ["At Risk", 445145.061],
+            ["Other", 201310.561],
+            ["Promising", 122044.570],
+            ["New Customers", 39117.800],
+            ["Dormant", 0]
+        ],
+        "tolerance": "0.005",
+        "expected_chart_type": "bar"
+    },
+    {
+        "id": "Q011",
+        "category": "scoring_ranking",
+        "question": "Quels sont les 3 clients ayant la plus forte probabilité de réachat à 30 jours ? Retourne uniquement leur identifiant et leur probabilité sous forme de ratio entre 0 et 1, par ordre décroissant de probabilité.",
+        "expected_status": "answered",
+        "expected_value": null,
+        "expected_rows": [
+            ["14156", 0.9481285930768928],
+            ["14527", 0.9472883026200347],
+            ["14606", 0.9461382241624425]
+        ],
+        "tolerance": "0.000001",
+        "expected_chart_type": "bar"
+    },
+    {
+        "id": "Q012",
+        "category": "time_series",
+        "question": "Montre-moi l'évolution du montant brut positif des ventes de juillet à novembre 2011 inclus. Retourne la date de début du mois et le montant brut positif, dans l'ordre chronologique.",
+        "expected_status": "answered",
+        "expected_value": null,
+        "expected_rows": [
+            ["2011-07-01", 719221.191],
+            ["2011-08-01", 759138.380],
+            ["2011-09-01", 1058590.172],
+            ["2011-10-01", 1154979.300],
+            ["2011-11-01", 1509496.330]
+        ],
+        "tolerance": "0.005",
+        "expected_chart_type": "line"
+    },
+    {
+        "id": "Q013",
+        "category": "cohort_retention",
+        "question": "Montre-moi l'évolution de la rétention de la cohorte de décembre 2009 entre M0 et M3 inclus. Retourne uniquement le numéro du mois et le taux de rétention sous forme de ratio entre 0 et 1, par ordre croissant du numéro du mois.",
+        "expected_status": "answered",
+        "expected_value": null,
+        "expected_rows": [
+            [0, 1.0],
+            [1, 0.352880],
+            [2, 0.334031],
+            [3, 0.425131]
+        ],
+        "tolerance": "0.000001",
+        "expected_chart_type": "line"
+    }
+]
