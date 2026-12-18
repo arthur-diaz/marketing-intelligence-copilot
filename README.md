@@ -6,6 +6,42 @@ Ce projet personnel combine Data Engineering, Data Analytics, Machine Learning e
 
 Il associe un entrepôt de données BigQuery, des transformations dbt, un modèle prédictif de réachat, un tableau de bord interactif et un assistant conversationnel capable d'interroger les données en langage naturel.
 
+## Aperçu du dashboard
+
+Le tableau de bord Streamlit réunit les analyses marketing, le ciblage prédictif et le Copilot IA dans une même interface.
+
+![Vue d'ensemble : ventes, commandes et panier moyen](docs/screenshots/overview.webp)
+
+<details>
+<summary><strong>Segmentation RFM — profils et contribution monétaire</strong></summary>
+
+![Segmentation des clients et contribution monétaire par segment RFM](docs/screenshots/segmentation.webp)
+
+</details>
+
+<details>
+<summary><strong>Analyse de la rétention — matrice des cohortes</strong></summary>
+
+![Matrice de rétention des cohortes mensuelles](docs/screenshots/retention.webp)
+
+</details>
+
+<details>
+<summary><strong>Scoring de réachat à 30 jours — distributions, déciles et ciblage</strong></summary>
+
+![Scoring LightGBM, déciles et sélection des clients](docs/screenshots/scoring.webp)
+
+</details>
+
+<details>
+<summary><strong>Copilot IA — question métier, résultats BigQuery et traçabilité SQL</strong></summary>
+
+![Copilot IA avec une réponse métier, la requête SQL et les métadonnées BigQuery](docs/screenshots/copilot.webp)
+
+</details>
+
+*Captures de l'application locale sur les données historiques du projet.*
+
 ## 1. Objectifs du projet
 
 Le projet répond à plusieurs problématiques métier :
